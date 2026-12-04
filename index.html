@@ -11,7 +11,7 @@
     <button class="add-book-btn">Add Book</button>
     <div id="form-dialogue">
         <h3>Add Book to Library</h3>
-        <form action="" id="add-book-form">
+        <form id="add-book-form">
             <div class="input-div">
                 <label for="author">Name of the Author</label>
                 <input type="text" name="author" id="author">
@@ -22,15 +22,17 @@
             </div>
             <div class="input-div">
                 <label for="no-of-pages">Number of pages of the book</label>
-                <input type="text" name="no-of-pages" id="no-of-pages">
+                <input type="number" name="no-of-pages" id="no-of-pages">
             </div>
             <button type="submit">Add Book</button>
         </form>
         <img src="./assets/icons/alpha-x.svg" alt="Closing icon for the dialog" class="close-dialogue" />
     </div>
-    <div class="library">
+    <div class="library-container">
         <h2>Here is the list of books available</h2>
+        <div class="book-container">
 
+        </div>
     </div>
    </div> 
    <script src="library.js"></script>

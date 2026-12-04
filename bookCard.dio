@@ -1,0 +1,31 @@
+<mxfile host="65bd71144e">
+    <diagram id="DnkLuMxWtcWL7BLMbp_A" name="Page-1">
+        <mxGraphModel dx="708" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="CLM5vBBusdREOWZQrI96-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="200" width="220" x="200" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="CLM5vBBusdREOWZQrI96-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="100" width="200" x="210" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="CLM5vBBusdREOWZQrI96-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Book Title :&amp;nbsp; Hidden Things" vertex="1">
+                    <mxGeometry height="20" width="165" x="210" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="CLM5vBBusdREOWZQrI96-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="200 pages" vertex="1">
+                    <mxGeometry height="30" width="70" x="340" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="CLM5vBBusdREOWZQrI96-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Author: Katu Thema" vertex="1">
+                    <mxGeometry height="30" width="110" x="210" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="CLM5vBBusdREOWZQrI96-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Mark Read" vertex="1">
+                    <mxGeometry height="20" width="70" x="340" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="CLM5vBBusdREOWZQrI96-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Reading Status :&amp;nbsp; Not Read" vertex="1">
+                    <mxGeometry height="30" width="110" x="210" y="350" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
