@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>The Odin Project</title>
+</head>
+<body>
+   <div class="library">
+    <button class="add-book-btn">Add Book</button>
+    <div id="form-dialogue">
+        <h3>Add Book to Library</h3>
+        <form action="" id="add-book-form">
+            <div class="input-div">
+                <label for="author">Name of the Author</label>
+                <input type="text" name="author" id="author">
+            </div>
+            <div class="input-div">
+                <label for="title">Title of the book</label>
+                <input type="text" name="title" id="title">
+            </div>
+            <div class="input-div">
+                <label for="no-of-pages">Number of pages of the book</label>
+                <input type="text" name="no-of-pages" id="no-of-pages">
+            </div>
+            <button type="submit">Add Book</button>
+        </form>
+        <img src="./assets/icons/alpha-x.svg" alt="Closing icon for the dialog" class="close-dialogue" />
+    </div>
+    <div class="library">
+        <h2>Here is the list of books available</h2>
+
+    </div>
+   </div> 
+   <script src="library.js"></script>
+</body>
+</html>
