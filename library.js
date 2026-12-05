@@ -72,12 +72,6 @@ function renderBook(book) {
     </div>
     `;
 
-
-//   bookCard.querySelector(".book-title").textContent = book.title;
-//   bookCard.querySelector(".book-author").textContent = book.author;
-//   bookCard.querySelector(".book-pages").textContent = book.pages;
-//   bookCard.querySelector(".book-status").textContent =
-//     book.read ? "Read" : "Not Read";
   bookContainer.appendChild(bookCard);
   libraryDisplay.style.display = "";
   dialogue.style.display = "none";
@@ -123,6 +117,7 @@ libraryDisplay.addEventListener("click", (e) => {
     myLibrary[bookIndex].read = true;
     bookCard.querySelector(".book-status").textContent = "Read";
     button.disabled = true;
+    button.style.backgroundColor = "gray";
   }
 });
 
